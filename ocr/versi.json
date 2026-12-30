@@ -1,0 +1,17 @@
+{
+  "tesseract": "7.0.0",
+  "berkas": [
+    "paddle-v1-ort.js",
+    "paddle-v1-ort-wasm.js",
+    "paddle-v1-ort.wasm",
+    "paddle-v1-deteksi.onnx",
+    "paddle-v1-baca.onnx",
+    "paddle-v1-huruf.json",
+    "worker.min.js",
+    "tesseract-core-lstm.wasm.js",
+    "tesseract-core-simd-lstm.wasm.js",
+    "tesseract-core-relaxedsimd-lstm.wasm.js",
+    "ind.traineddata",
+    "eng.traineddata"
+  ]
+}
